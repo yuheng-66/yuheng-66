@@ -49,10 +49,7 @@ I built a wireless microphone and shortcut pad for my Mac. Its round touchscreen
 |---|---|---|
 | [**sidecue**](https://github.com/yuheng-66/sidecue) | Real-time English interview captioning, zh-TW translation, and zero-button iPhone/iPad Safari companion over Tailscale | [Repo](https://github.com/yuheng-66/sidecue) |
 | [**ai-rubiks-wr-3d**](https://github.com/yuheng-66/ai-rubiks-wr-3d) | 3D AI Rubik's Cube live solver challenging the 2.51s World Record at realistic 15 TPS (AlphaCube DNN + cubing.js) | [Repo](https://github.com/yuheng-66/ai-rubiks-wr-3d) |
-| [**Multimodal-medical-AI-model**](https://github.com/yuheng-66/Multimodal-medical-AI-model) | Multimodal fusion of imaging, proteomics, metabolomics, and clinical data for neurodegenerative risk prediction | [Repo](https://github.com/yuheng-66/Multimodal-medical-AI-model) |
-| [**dementia-audio-analysis**](https://github.com/yuheng-66/dementia-audio-analysis) | Speech & BERT NLP feature extraction pipeline for dementia screening | [Repo](https://github.com/yuheng-66/dementia-audio-analysis) |
-| [**MLB-Statcast-Visualizer-3D**](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) | Interactive 2D/3D pitch trajectory renderer and player radar analytics for MLB Statcast | [Repo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) |
-| [**MoodLine**](https://github.com/yuheng-66/MoodLine) | Local-first LINE chat analytics with response-time metrics and interactive word clouds | [Repo](https://github.com/yuheng-66/MoodLine) · [Live Demo](https://bik5gb3m4gaklszq2wqjn4b3zg.mausbot.page/) |
+| [**MLB-Statcast-Visualizer-3D**](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) | Interactive 2D/3D pitch trajectory renderer and player radar analytics for MLB Statcast | [Repo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) · [Live Demo](https://mlb-statcast-visualizer-3-d.vercel.app) |
 
 ---
 
