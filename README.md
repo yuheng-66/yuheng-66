@@ -13,14 +13,14 @@ B.S. in Industrial Engineering and Management, **National Yang Ming Chiao Tung U
 <tr>
 <td width="50%" valign="top">
 
-#### 1. [Hank Voice Dial](https://github.com/yuheng-66/hank-esp32-voice-dial)
+#### 1. [VoiceDial](https://github.com/yuheng-66/esp32-voice-dial)
 **ESP32-S3 · C++ · BLE HID & GATT · Swift / Core Audio**
 
 Pocket wireless microphone, BLE HID macro pad, and AI quota companion with a 1.75" round AMOLED touchscreen: tap **Mic** to dictate English into Mac, highlight, and tap **GPT** to reformat into structured checkboxes.
 
-[Repo](https://github.com/yuheng-66/hank-esp32-voice-dial) · [Watch 15s Voice Demo](https://github.com/yuheng-66/hank-esp32-voice-dial/raw/refs/heads/main/demo/hank.mp4)
+[Repo](https://github.com/yuheng-66/esp32-voice-dial) · [Watch 15s Voice Demo](https://github.com/yuheng-66/esp32-voice-dial/raw/refs/heads/main/demo/voicedial.mp4)
 
-<p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/hank-esp32-voice-dial/main/demo/hank.gif" width="380" alt="Hank ESP32-S3 + Mac dual-screen voice-to-checklist demo"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/esp32-voice-dial/main/demo/voicedial.gif" width="380" alt="VoiceDial ESP32-S3 + Mac dual-screen voice-to-checklist demo"></p>
 </td>
 <td width="50%" valign="top">
 
@@ -53,9 +53,9 @@ Native macOS menu bar utility tracking remaining quota, reset countdowns, and un
 
 Interactive baseball analytics platform with real-time 3D pitch trajectory rendering, pitcher-vs-batter matchup timelines, and percentile radar charts.
 
-[Repo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) · [Live Demo](https://mlb-statcast-visualizer-3-d.vercel.app)
+[Repo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) · [Live Demo](https://mlb-statcast-visualizer-3-d.vercel.app) · [Watch Demo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D/raw/refs/heads/main/assets/demo.mp4)
 
-<p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/MLB-Statcast-Visualizer-3D/main/assets/demo.png" width="380" alt="MLB Statcast Visualizer 3D dashboard"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/MLB-Statcast-Visualizer-3D/main/assets/demo.gif" width="380" alt="MLB Statcast Visualizer 3D dashboard"></p>
 </td>
 </tr>
 </table>
