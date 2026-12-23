@@ -18,7 +18,7 @@ B.S. in Industrial Engineering and Management, **National Yang Ming Chiao Tung U
 
 Pocket wireless microphone, BLE HID macro pad, and AI quota companion with a 1.75" round AMOLED touchscreen: tap **Mic** to dictate English into Mac, highlight, and tap **GPT** to reformat into structured checkboxes.
 
-[Repo](https://github.com/yuheng-66/esp32-voice-dial) · [Watch 15s Voice Demo](https://github.com/yuheng-66/esp32-voice-dial/raw/refs/heads/main/demo/voicedial.mp4)
+[Live Simulator](https://yuheng-66.github.io/esp32-voice-dial/) · [Repo](https://github.com/yuheng-66/esp32-voice-dial) · [Watch 15s Voice Demo](https://github.com/yuheng-66/esp32-voice-dial/raw/refs/heads/main/demo/voicedial.mp4)
 
 <p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/esp32-voice-dial/main/demo/voicedial.gif" width="380" alt="VoiceDial ESP32-S3 + Mac dual-screen voice-to-checklist demo"></p>
 </td>
@@ -29,7 +29,7 @@ Pocket wireless microphone, BLE HID macro pad, and AI quota companion with a 1.7
 
 Real-time English interview captioning, Traditional Chinese (`zh-TW`) translation, and a zero-button iPhone/iPad Safari companion running headlessly over WireGuard-encrypted Tailscale.
 
-[Repo](https://github.com/yuheng-66/sidecue) · [Watch Demo](https://github.com/yuheng-66/sidecue/raw/refs/heads/main/assets/demo.mp4)
+[Live Simulator](https://yuheng-66.github.io/sidecue/) · [Repo](https://github.com/yuheng-66/sidecue) · [Watch Demo](https://github.com/yuheng-66/sidecue/raw/refs/heads/main/assets/demo.mp4)
 
 <p align="center"><img src="https://raw.githubusercontent.com/yuheng-66/sidecue/main/assets/demo.gif" width="380" alt="SideCue dual-screen demo"></p>
 </td>
