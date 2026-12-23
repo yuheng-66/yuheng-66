@@ -27,7 +27,7 @@ A pocket wireless voice controller, BLE HID macro pad, and AI quota companion bu
 #### 2. [SideCue](https://github.com/yuheng-66/sidecue)
 **Electron · Node.js · Gemini · Tailscale**
 
-Real-time English interview captioning, Traditional Chinese (`zh-TW`) translation, and a zero-button iPhone/iPad Safari companion over WireGuard-encrypted Tailscale (`20/20` unit tests).
+Local-first real-time bilingual meeting & lecture captioner (`EN → zh-TW`) with a zero-button iPhone/iPad Safari companion over WireGuard-encrypted Tailscale (`20/20` unit tests).
 
 [Live Simulator](https://yuheng-66.github.io/sidecue/) · [Repo](https://github.com/yuheng-66/sidecue) · [Architecture](https://github.com/yuheng-66/sidecue/blob/main/docs/ARCHITECTURE.md)
 
