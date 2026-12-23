@@ -39,7 +39,7 @@ I built a wireless microphone and shortcut pad for my Mac. Its round touchscreen
 ### Focus Areas
 - **Medical AI & Deep Learning**: 3D medical image segmentation, multimodal clinical/omics fusion, and speech-based cognitive screening.
 - **AI Agents & Developer Tooling**: Workflow automation, multi-provider quota telemetry (macOS/SwiftUI), and ESP32-S3 hardware-AI interfaces.
-- **Quantitative & Data Systems**: Point-in-time Taiwan equity research pipelines, intraday monitoring, and interactive 3D sports analytics.
+- **Interactive ML & Data Systems**: Real-time 3D sports analytics (MLB Statcast), deep-learning puzzle solvers, and local-first privacy tools.
 
 ---
 
@@ -47,12 +47,12 @@ I built a wireless microphone and shortcut pad for my Mac. Its round touchscreen
 
 | Project | Focus | Links |
 |---|---|---|
+| [**sidecue**](https://github.com/yuheng-66/sidecue) | Real-time English interview captioning, zh-TW translation, and zero-button iPhone/iPad Safari companion over Tailscale | [Repo](https://github.com/yuheng-66/sidecue) |
+| [**ai-rubiks-wr-3d**](https://github.com/yuheng-66/ai-rubiks-wr-3d) | 3D AI Rubik's Cube live solver challenging the 2.51s World Record at realistic 15 TPS (AlphaCube DNN + cubing.js) | [Repo](https://github.com/yuheng-66/ai-rubiks-wr-3d) |
 | [**Multimodal-medical-AI-model**](https://github.com/yuheng-66/Multimodal-medical-AI-model) | Multimodal fusion of imaging, proteomics, metabolomics, and clinical data for neurodegenerative risk prediction | [Repo](https://github.com/yuheng-66/Multimodal-medical-AI-model) |
 | [**dementia-audio-analysis**](https://github.com/yuheng-66/dementia-audio-analysis) | Speech & BERT NLP feature extraction pipeline for dementia screening | [Repo](https://github.com/yuheng-66/dementia-audio-analysis) |
 | [**MLB-Statcast-Visualizer-3D**](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) | Interactive 2D/3D pitch trajectory renderer and player radar analytics for MLB Statcast | [Repo](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D) |
-| [**TaiwanQuant-AI-Lab**](https://github.com/yuheng-66/TaiwanQuant-AI-Lab) | Reproducible, point-in-time AI research workbench for Taiwan equities | [Repo](https://github.com/yuheng-66/TaiwanQuant-AI-Lab) |
 | [**MoodLine**](https://github.com/yuheng-66/MoodLine) | Local-first LINE chat analytics with response-time metrics and interactive word clouds | [Repo](https://github.com/yuheng-66/MoodLine) · [Live Demo](https://bik5gb3m4gaklszq2wqjn4b3zg.mausbot.page/) |
-| [**adcom-sop-reviewer**](https://github.com/yuheng-66/adcom-sop-reviewer) | Admissions Committee Agent Skill for STEM graduate SOP auditing and red-flag detection | [Repo](https://github.com/yuheng-66/adcom-sop-reviewer) |
 
 ---
 
