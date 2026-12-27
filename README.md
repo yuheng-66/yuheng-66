@@ -23,12 +23,10 @@ End-to-end semiconductor wafer compound-defect benchmark on **MixedWM38 (38,015 
 
 A pocket wireless voice controller, BLE HID macro pad, and AI quota companion built on a 1.75" round AMOLED touchscreen (`466×466`). Streams 16 kHz mono audio in 86-byte IMA ADPCM frames (`SNR = 34.3 dB`) to a native macOS Core Audio bridge (`48 kHz` via BlackHole 2ch): tap **Mic** to dictate English into Mac, highlight, and tap **GPT** to reformat into structured Markdown checkboxes.
 
-**[🌐 Try Live Simulator](https://yuheng-66.github.io/esp32-voice-dial/)** · **[Repo](https://github.com/yuheng-66/esp32-voice-dial)** · **[Architecture & Wire Protocol](https://github.com/yuheng-66/esp32-voice-dial/blob/main/docs/ARCHITECTURE.md)** · **[▶ Watch 15s Voice Demo](https://github.com/yuheng-66/esp32-voice-dial/raw/refs/heads/main/demo/voicedial.mp4)**
+**[🌐 Try Live Simulator](https://yuheng-66.github.io/esp32-voice-dial/)** · **[Repo](https://github.com/yuheng-66/esp32-voice-dial)** · **[Architecture & Wire Protocol](https://github.com/yuheng-66/esp32-voice-dial/blob/main/docs/ARCHITECTURE.md)** · **[🎬 60fps Launch Film](https://yuheng-66.github.io/esp32-voice-dial/launch.html)** · **[▶ Watch 15s Voice Demo](https://github.com/yuheng-66/esp32-voice-dial/raw/refs/heads/main/demo/voicedial.mp4)**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yuheng-66/esp32-voice-dial/main/demo/voicedial.gif" width="520" alt="VoiceDial ESP32-S3 + Mac dual-screen voice-to-checklist demo">
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/yuheng-66/esp32-voice-dial/main/demo/hardware-demo.gif" width="225" alt="VoiceDial real ESP32-S3 hardware close-up">
+  <img src="https://raw.githubusercontent.com/yuheng-66/esp32-voice-dial/main/demo/voicedial-cinetic.gif" width="760" alt="VoiceDial Cinetic 3.1 motion launch film">
 </p>
 
 ---
