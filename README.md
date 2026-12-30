@@ -19,7 +19,7 @@ Wireless voice controller, BLE HID macro pad, and AI quota companion on an ESP32
 </p>
 
 ### [EdgeWafer-AD](https://github.com/yuheng-66/edgewafer-ad)
-Compound semiconductor wafer defect classification and OOD detection benchmark on MixedWM38 (`38,015` wafers). Static INT8 QDQ quantization reaches `3.75×` CPU speedup (`10.72 MB`, `444 wafers/s`, `0.9740` Macro-F1) and detects `17,000` unseen 3+/4-mix defects at `0.9795` AUROC.
+Compound semiconductor wafer defect inspection and OOD detection benchmark on MixedWM38 (`38,015` wafers) and WM-811K (`60,519` lot-aware wafers). Hits `0.9892` 3-seed Macro-F1, `0.9918` unseen OOD AUROC (`0.58%` FPR@95TPR), `0.9079` zero-leakage WM-811K Defect-8 F1, and `10.71 MB` Static QDQ INT8 (`up to 493 wafers/s` on CPU).
 
 [Live Inspector](https://yuheng-66.github.io/edgewafer-ad/) · [Repo](https://github.com/yuheng-66/edgewafer-ad) · [Demo MP4](https://github.com/yuheng-66/edgewafer-ad/raw/refs/heads/main/demo/edgewafer-demo.mp4)
 
