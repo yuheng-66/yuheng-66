@@ -1,6 +1,6 @@
 # Yu-Heng Huang
 
-Taipei, Taiwan · B.S. Industrial Engineering & Management, NYCU (AI R&D in Prof. Yuan-Fu Liao's lab).
+Taipei, Taiwan · B.S. Industrial Engineering & Management, NYCU.
 
 I build embedded hardware interfaces, edge ML benchmarks, and small macOS tools I use every day.  
 [Portfolio](https://ow6z30j8t0knqlgxvyombb1f9x.mausbot.page/)
